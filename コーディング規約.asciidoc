@@ -1,0 +1,8 @@
+## 概要
+VS codeの拡張機能である、「EditorConfig for VS Code」を使いましょう。
+.editorconfigは狩野より配布したものを使ってください。
+開発途中にコーディング規約を改定しなければいけない状況になった場合、
+まず狩野に相談して、検討後、チームメンバ内で共有するものとします。
+
+EditorConfig for VS Codeについて
+https://www.neputa-note.net/2020/10/vscode-editorconfig.html
