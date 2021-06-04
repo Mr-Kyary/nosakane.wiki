@@ -1,12 +1,11 @@
 # 経緯
-<a name="story"></a>
 ***坂根先生「あーあ、学生の就職活動の予定を把握できるシステム、誰か作ってくれねえかなぁ！」***
 
 白羽の矢🏹➡️➡️➡️僕たち
 
+<a name="story"></a>
 
 # 1 概要
-<a name="abstract"></a>
 学生の就職活動（会社訪問、面接）の予定をGoogleカレンダーに書き出すシステムです。
 
 学生は、WEBブラウザもしくはLINE上で就職活動の予定の作成・編集等ができます。
@@ -17,21 +16,23 @@
 - 会社一覧の追加、削除
 - 投稿種別の追加、削除
 
+<a name="abstract"></a>
 
 # 2 開発ルール
+
 <a name="dev_rule"></a>
 
 
 ## 2.1 作業フロー
-<a name="flow"></a>
 <img src="https://user-images.githubusercontent.com/67830980/120818117-47c3b180-c58d-11eb-9209-2aea4e6d40f1.png" alt="work_flow">
 上記のフローチャートを元に開発を進めてください。
+
+<a name="flow"></a>
 
 ブランチの命名については、<a href="https://github.com/Mr-Kyary/nosakane/wiki/ブランチの命名規則">ブランチの命名規則</a>を参照してください。
 
 
 ## 2.2 コーディング規約
-<a name="code_conv"></a>
 VS codeの拡張機能である、「EditorConfig for VS Code」を使いましょう。
 
 .editorconfigは狩野より配布したものを使ってください。
@@ -44,12 +45,13 @@ VS codeの拡張機能である、「EditorConfig for VS Code」を使いまし�
 
  - https://www.neputa-note.net/2020/10/vscode-editorconfig.html
 
+<a name="code_conv"></a>
+
 ## 2.3 命名規則
 <a name="name_conv"></a>
 
 
 ### 2.3.1 ブランチ
-<a name="branch"></a>
 |ブランチ機能名|役割|派生元|マージ先|
 | ---- | ---- | ---- | ---- |
 |master|公開するものを置くブランチ|-|-|		
@@ -62,9 +64,10 @@ branchの命名は **「_ブランチ機能名/issue番号_」** としてくだ
 
 参考元：https://qiita.com/c6tower/items/fe2aa4ecb78bef69928f
 
+<a name="branch"></a>
+
 
 ### 2.3.2 データベース
-<a name="database"></a>
 - 共通
   - 小文字を使用すること。**大文字は使用しない。**
   - スネークケースを使用すること。**単語はアンダースコア（_）で区切ること。**
@@ -78,3 +81,6 @@ branchの命名は **「_ブランチ機能名/issue番号_」** としてくだ
   - 時間を表すカラムは **過去分詞_on 、過去分詞_at**　とすること。<br>(e.g.) 🙆‍♂️→created_at、 scheduled_at など
 
 参考元：https://qiita.com/genzouw/items/35022fa96c120e67c637
+
+<a name="database"></a>
+
