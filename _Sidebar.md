@@ -1,3 +1,3 @@
 -　開発ルール
- - [コーディング規則](google.com)
- - [命名規則](https://github.com/Mr-Kyary/nosakane/wiki/%E3%80%90%E5%91%BD%E5%90%8D%E8%A6%8F%E5%89%87%E3%80%91)
+ - [コーディング規約]((https://github.com/Mr-Kyary/nosakane/wiki/コーディング規約)
+ - [命名規則](https://github.com/Mr-Kyary/nosakane/wiki/命名規則)
