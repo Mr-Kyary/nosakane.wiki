@@ -34,6 +34,8 @@
 
 ブランチの命名については、<a href="#2321-ブランチ">ブランチの命名規則</a>を参照してください。
 
+参考元：https://qiita.com/fukubaka0825/items/c7710b4e87d478c8ba3b
+
 <br />
 <br />
 
