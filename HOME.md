@@ -150,11 +150,11 @@ $global_var =10     //クラス変数
 #### 2.3.2.1 ブランチ
 |ブランチ機能名|役割|派生元|マージ先|備考|
 | ---- | ---- | ---- | ---- | ---- |
-|master|公開するものを置くブランチ|-|-|-|	
-|develop|開発中のものを置くブランチ|master|master|-|
-|release|次にリリースするものを置くブランチ|develop|develop, master|-|
+|main|公開するものを置くブランチ|-|-|-|	
+|develop|開発中のものを置くブランチ|main|main|-|
+|release|次にリリースするものを置くブランチ|develop|develop, main|-|
 |feature-*|新機能開発中に使うブランチ|develop|develop|-|
-|hotfix-*|公開中のもののバグ修正用ブランチ|master|develop, master|使用しない|
+|hotfix-*|公開中のもののバグ修正用ブランチ|main|develop, main|使用しない|
 
 branchの命名は **「_上記の表のブランチ機能名/issue番号\_実装する機能_」** としてください。<br>
 **「_feature-*_」** の「*(アスタリスク)」の部分にはdevelopから派生したfeatureブランチからもう一度ブランチを切る場合などに入力してください。<br>
