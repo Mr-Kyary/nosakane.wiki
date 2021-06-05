@@ -25,7 +25,7 @@
 # 2 開発ルール
 
 ## 2.1 作業フロー
-<img src="https://user-images.githubusercontent.com/67830980/120818117-47c3b180-c58d-11eb-9209-2aea4e6d40f1.png" alt="work_flow">
+<img src="https://user-images.githubusercontent.com/67830980/120894019-3217c000-c651-11eb-8cba-da79f752a51c.png" alt="work_flow">
 上記のフローチャートを元に開発を進めてください。
 
 ブランチの命名については、<a href="#2321-ブランチ">ブランチの命名規則</a>を参照してください。
