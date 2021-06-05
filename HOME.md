@@ -148,18 +148,41 @@ $global_var =10     //クラス変数
 
 
 #### 2.3.2.1 ブランチ
-|ブランチ機能名|役割|派生元|マージ先|
-| ---- | ---- | ---- | ---- |
-|master|公開するものを置くブランチ|-|-|	
-|develop|開発中のものを置くブランチ|master|master|
-|release|次にリリースするものを置くブランチ|develop|develop, master|
-|feature-*|新機能開発中に使うブランチ|develop|develop|
-|hotfix-*|公開中のもののバグ修正用ブランチ|master|develop, master|
+|ブランチ機能名|役割|派生元|マージ先|備考|
+| ---- | ---- | ---- | ---- | ---- |
+|master|公開するものを置くブランチ|-|-|-|	
+|develop|開発中のものを置くブランチ|master|master|-|
+|release|次にリリースするものを置くブランチ|develop|develop, master|-|
+|feature-*|新機能開発中に使うブランチ|develop|develop|-|
+|hotfix-*|公開中のもののバグ修正用ブランチ|master|develop, master|使用しない|
 
 <br />
 <br />
 
-branchの命名は **「_ブランチ機能名/issue番号_」** としてください。
+branchの命名は **「_上記の表のブランチ機能名/issue番号\_実装する機能_」** としてください。<br>
+**「_feature-*_」** の「*(アスタリスク)」の部分にはdevelopから派生したfeatureブランチからもう一度ブランチを切る場合などに入力してください。<br>
+区切り文字は **「_（アンダースコア）」** を使用してください。<br>
+また、 ブランチで実装する機能名は **簡潔に記述すること** を意識してください。<br>
+
+<br />
+<br />
+
+(e.g.)
+```
+git branch feature/#1_user_login_function
+```
+
+⇨ユーザーログイン機能を追加するブランチ
+<br />
+<br />
+
+```
+git branch feature-user-controller/#1_user_login_function
+```
+
+⇨ユーザーログイン機能を追加するブランチから<br>Userコントローラーを追加するときにブランチを切る場合
+<br />
+<br />
 
 参考元：https://qiita.com/c6tower/items/fe2aa4ecb78bef69928f
 
@@ -174,6 +197,8 @@ branchの命名は **「_ブランチ機能名/issue番号_」** としてくだ
 なお、機能追加した際のコミットのコミットメッセージには***必ず対応したissue番号***をコミットメッセージの文末に入れてください。
 <br />
 <br />
+
+(e.g.)<br>
 ```
 git commit -m "ユーザーの設定ファイルを変更しました。"
 ```
