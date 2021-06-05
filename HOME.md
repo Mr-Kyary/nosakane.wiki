@@ -1,4 +1,3 @@
-<a name="story"></a>
 # 経緯
 ***坂根先生「あーあ、学生の就職活動の予定を把握できるシステム、誰か作ってくれねえかなぁ！」***
 
@@ -8,7 +7,6 @@
 <br />
 
 
-<a name="abstract 1"></a>
 # 1 概要
 学生の就職活動（会社訪問、面接）の予定をGoogleカレンダーに書き出すシステムです。
 
@@ -24,10 +22,8 @@
 <br />
 
 
-<a name="dev_rule 2"></a>
 # 2 開発ルール
 
-<a name="flow 2.1"></a>
 ## 2.1 作業フロー
 <img src="https://user-images.githubusercontent.com/67830980/120818117-47c3b180-c58d-11eb-9209-2aea4e6d40f1.png" alt="work_flow">
 上記のフローチャートを元に開発を進めてください。
