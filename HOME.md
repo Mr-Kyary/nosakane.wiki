@@ -28,7 +28,8 @@
 <img src="https://user-images.githubusercontent.com/67830980/120894019-3217c000-c651-11eb-8cba-da79f752a51c.png" alt="work_flow">
 上記のフローチャートを元に開発を進めてください。
 
-ブランチの命名については、<a href="#2321-ブランチ">ブランチの命名規則</a>を参照してください。
+ブランチの命名については、<a href="#2321-ブランチ">ブランチの命名規則</a>を参照してください。<br>
+developにマージする際、Github上でプルリクエストを出して、もう一方の作業班に再鑑してもらってからマージしましょう。<br>
 
 参考元：https://qiita.com/fukubaka0825/items/c7710b4e87d478c8ba3b
 
